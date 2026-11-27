@@ -265,6 +265,7 @@ export default function HomePage() {
 
   const heroRef = useRef<HTMLElement>(null);
   const aboutRef = useRef<HTMLElement>(null);
+  const lastWorkBlockRef = useRef<HTMLDivElement>(null);
   const fullListRef = useRef<HTMLElement>(null);
 
   const [scopeTrackY, setScopeTrackY] = useState("0%");
@@ -322,7 +323,14 @@ export default function HomePage() {
   const floatingCardY = useTransform(heroProgress, [0, 1], [0, -36]);
 
   const { scrollYProgress: aboutProgress } = useScroll();
-  const aboutCardY = useTransform(aboutProgress, [0, 1], [32, -32]);
+  const aboutCardY = useTransform(aboutProgress, [0, 1], [24, -24]);
+
+  const { scrollYProgress: lastWorkProgress } = useScroll({
+    target: lastWorkBlockRef,
+    offset: ["start end", "end start"],
+  });
+  const contactRevealY = useTransform(lastWorkProgress, [0.35, 0.9], [48, 0]);
+  const contactRevealOpacity = useTransform(lastWorkProgress, [0.3, 0.85], [0.65, 1]);
 
   const handleSelectWorkItem = (categoryTitle: string, workItem: string) => {
     const mappedService = categoryTitle.includes("Interior Finishes")
