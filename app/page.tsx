@@ -22,15 +22,16 @@ import {
 } from "lucide-react";
 
 const EASE_SMOOTH: [number, number, number, number] = [0.22, 1, 0.36, 1];
+const BASE_PATH = "/GK";
 
 const HERO_SLIDES = [
   {
-    src: "/image/Modern_luxury_home_interior_design_ac889598_2K.jpg",
+    src: `${BASE_PATH}/image/Modern_luxury_home_interior_design_ac889598_2K.jpg",
     alt: "Modern luxury home interior design and remodeling in Tampa Bay",
     badge: "Florida Licensed · #CGC 1539267",
   },
   {
-    src: "/image/Modern_home_indoor_outdoor_trans…_1eafb029_2K.jpg",
+    src: `${BASE_PATH}/image/Modern_home_indoor_outdoor_trans…_1eafb029_2K.jpg",
     alt: "Modern home indoor-outdoor transition and patio in Odessa, FL",
     badge: "Odessa & Greater Tampa Bay, FL",
   },
@@ -80,7 +81,7 @@ const SERVICE_TABS = [
       "Staircases & guardrails",
       "Decks & balconies",
     ],
-    image: "/image/13.jpg",
+    image: `${BASE_PATH}/image/13.jpg",
     imageAlt: "Carpentry and framing work by GK Construction Group",
   },
   {
@@ -95,7 +96,7 @@ const SERVICE_TABS = [
       "Waterproofing & underlayment",
       "Cabinets, countertops & fixtures",
     ],
-    image: "/image/13.jpg",
+    image: `${BASE_PATH}/image/13.jpg",
     imageAlt: "Interior finishes and remodeling by GK Construction Group",
   },
   {
@@ -110,7 +111,7 @@ const SERVICE_TABS = [
       "Walkways, pads & flatwork",
       "Concrete patching & leveling",
     ],
-    image: "/image/13.jpg",
+    image: `${BASE_PATH}/image/13.jpg",
     imageAlt: "Exterior structures and light concrete work by GK Construction Group",
   },
   {
@@ -125,7 +126,7 @@ const SERVICE_TABS = [
       "Cabinet & vanity installation",
       "FL Building Code compliant",
     ],
-    image: "/image/13.jpg",
+    image: `${BASE_PATH}/image/13.jpg",
     imageAlt: "Kitchen and bath remodeling by GK Construction Group",
   },
   {
@@ -140,7 +141,7 @@ const SERVICE_TABS = [
       "Outdoor shade & trim",
       "Licensed & insured execution",
     ],
-    image: "/image/13.jpg",
+    image: `${BASE_PATH}/image/13.jpg",
     imageAlt: "Outdoor structures by GK Construction Group",
   },
   {
@@ -155,7 +156,7 @@ const SERVICE_TABS = [
       "Punch-list & finish corrections",
       "Odessa & Greater Tampa Bay",
     ],
-    image: "/image/13.jpg",
+    image: `${BASE_PATH}/image/13.jpg",
     imageAlt: "Project management and general contractor support",
   },
 ];
