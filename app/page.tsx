@@ -560,7 +560,7 @@ export default function HomePage() {
         transition={{ duration: 0.7, ease: EASE_SMOOTH }}
         className="border-t border-neutral-950/10 bg-[#efede8] py-20 sm:py-24"
       >
-        <div className="mt-10 flex flex-nowrap items-center justify-start gap-2.5 overflow-x-auto pb-2 snap-x snap-mandatory [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:flex-wrap md:justify-center md:overflow-visible md:pb-0">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
