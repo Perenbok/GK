@@ -329,8 +329,8 @@ export default function HomePage() {
     target: lastWorkBlockRef,
     offset: ["start end", "end start"],
   });
-  const contactRevealY = useTransform(lastWorkProgress, [0.35, 0.9], [48, 0]);
-  const contactRevealOpacity = useTransform(lastWorkProgress, [0.3, 0.85], [0.65, 1]);
+  const contactRevealY = useTransform(lastWorkProgress, [0, 1], [32, -16]);
+  const contactRevealOpacity = useTransform(lastWorkProgress, [0, 0.25], [1, 1]);
 
   const handleSelectWorkItem = (categoryTitle: string, workItem: string) => {
     const mappedService = categoryTitle.includes("Interior Finishes")
